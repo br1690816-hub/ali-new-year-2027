@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#16052d">
+<title>علی کے لیے ایک خاص سرپرائز ✨</title>
+<style>
+:root{--pink:#ff62bd;--gold:#ffd978;--purple:#16052d;--lav:#bda2ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;overflow-x:hidden;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 50% 0%,#51206e 0%,#24103f 42%,#0d061d 100%);text-align:center}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#ffb5e6 1px,transparent 1px);background-size:53px 53px,91px 91px;background-position:0 0,25px 30px;animation:twinkle 4s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.2}to{opacity:.75}}
+main{position:relative;z-index:1;width:min(100% - 28px,720px);margin:auto;padding:34px 0 70px}
+.eyebrow{color:var(--gold);letter-spacing:2px;font-size:13px;margin:8px 0}
+h1{font-size:clamp(32px,8vw,56px);line-height:1.25;margin:10px 0;color:#fff;text-shadow:0 0 22px #ff62bd88}
+.sub{color:#eadcfb;font-size:16px;line-height:1.9}
+.gift-area{margin:38px auto 24px;min-height:190px;display:grid;place-items:center}
+.gift{position:relative;width:142px;height:112px;cursor:pointer;filter:drop-shadow(0 12px 24px #ff62bd55);animation:bob 2s ease-in-out infinite;transition:transform .5s}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+.box{position:absolute;bottom:0;left:0;width:142px;height:88px;border-radius:9px;background:linear-gradient(135deg,#ff4fae,#a72dcb);border:2px solid #ffc1e8}
+.box:before{content:"";position:absolute;left:58px;top:0;width:25px;height:100%;background:linear-gradient(90deg,#ffe18a,#fff0b6,#e5a72e)}
+.lid{position:absolute;top:9px;left:-8px;width:158px;height:27px;border-radius:8px;background:linear-gradient(135deg,#ff9ad5,#e33c9d);border:2px solid #ffd0eb;z-index:2;transform-origin:12% 100%;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.lid:after{content:"";position:absolute;left:68px;top:0;width:23px;height:100%;background:#ffe08a}
+.bow{position:absolute;top:-17px;left:49px;width:45px;height:27px;z-index:3}
+.bow:before,.bow:after{content:"";position:absolute;width:24px;height:18px;border:6px solid var(--gold);border-radius:70% 70% 15% 70%;transform:rotate(25deg)}
+.bow:after{left:20px;transform:scaleX(-1) rotate(25deg)}
+.gift.open{animation:none;transform:translateY(20px) scale(.9)}
+.gift.open .lid{transform:translate(-24px,-72px) rotate(-28deg)}
+.tap{color:#ffe4f4;font-size:14px;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{opacity:.5}}
+button{border:0;border-radius:999px;padding:14px 25px;font-size:16px;font-weight:700;color:#35103f;background:linear-gradient(90deg,#ffe39a,#ff8bcf);box-shadow:0 8px 24px #ff62bd44;cursor:pointer}
+button:active{transform:scale(.97)}
+.panel{display:none;margin:22px auto 0;padding:22px 18px;border:1px solid #ffffff38;border-radius:22px;background:#ffffff12;backdrop-filter:blur(12px);box-shadow:0 12px 40px #0003}
+.panel.show{display:block;animation:rise .8s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+input{display:block;width:min(100%,300px);margin:14px auto;padding:14px;border-radius:12px;border:1px solid #d8b5ff;background:#fff;color:#261139;text-align:center;font-size:17px;outline:none}
+.msg{font-size:17px;line-height:2.05;color:#fff0fb}
+.gold{color:var(--gold)}
+.photo-note{margin:20px 0 0;color:#d8c8ed;font-size:13px}
+.photo-slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.photo-slot{min-height:125px;border:1px dashed #e9b9ff88;border-radius:16px;background:#ffffff0b;display:grid;place-items:center;color:#e7d7fa;font-size:13px;padding:12px}
+footer{margin-top:35px;color:#bda8d6;font-size:13px}
+#fireworks{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.floating{position:fixed;bottom:-30px;z-index:2;pointer-events:none;animation:floatUp linear forwards;font-size:22px}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.hidden{display:none!important}
+@media(max-width:420px){main{padding-top:24px}.photo-slot{min-height:105px}}
+</style>
+</head>
+<body>
+<canvas id="fireworks"></canvas>
+<main>
+  <div class="eyebrow">✨ ایک خاص دوست کے نام ✨</div>
+  <h1>Happy New Year<br><span class="gold">2027</span> 🎉</h1>
+  <p class="sub">علی، تمہارے لیے ایک چھوٹا سا سرپرائز تیار کیا ہے۔<br>گفٹ کھولو اور دیکھو! 💖</p>
+  <div class="gift-area">
+    <div class="gift" id="gift" role="button" tabindex="0" aria-label="گفٹ کھولیں">
+      <div class="bow"></div><div class="lid"></div><div class="box"></div>
+    </div>
+  </div>
+  <div class="tap" id="tapText">🎁 گفٹ باکس پر ٹیپ کرو</div>
+  <section class="panel" id="lockPanel">
+    <h2>🔐 سرپرائز کا خفیہ کوڈ</h2>
+    <p class="sub">اپنا خاص کوڈ لکھو ❤️</p>
+    <input id="pass" type="password" placeholder="یہاں پاس ورڈ لکھیں" autocomplete="off">
+    <button id="unlock">سرپرائز کھولو ✨</button>
+    <p id="error" style="color:#ffb4d1;min-height:22px"></p>
+  </section>
+  <section class="panel" id="surprise">
+    <div style="font-size:34px">🎆 💖 🎇</div>
+    <h2 class="gold">میرے پیارے دوست علی کے نام</h2>
+    <p class="msg">نیا سال تمہاری زندگی میں بے شمار خوشیاں، کامیابیاں اور سکون لے کر آئے۔<br>
+    ہماری دوستی میرے لیے بہت خاص ہے۔ دعا ہے کہ آنے والا ہر دن تمہارے لیے پہلے سے بہتر ہو، تمہارے چہرے پر مسکراہٹ رہے اور تمہارے سارے اچھے خواب پورے ہوں۔<br>
+    <span class="gold">شکریہ ہر اچھے لمحے اور ہر یاد کے لیے۔</span><br>
+    ہمیشہ خوش رہو، میرے دوست! 🫂❤️</p>
+    <div class="photo-slots">
+      <div class="photo-slot">📸<br>علی کی تصویر یہاں شامل ہوگی</div>
+      <div class="photo-slot">💫<br>ایک خوبصورت یاد یہاں ہوگی</div>
+    </div>
+    <p class="photo-note">تصویریں بعد میں شامل کر دیں گے۔</p>
+    <h2>🎊 Happy New Year 2027, Ali! 🎊</h2>
+    <button id="again">دوبارہ جشن مناؤ 🎆</button>
+  </section>
+  <footer>Made with ❤️ for Ali</footer>
+</main>
+<script>
+const gift=document.getElementById('gift'),lockPanel=document.getElementById('lockPanel'),surprise=document.getElementById('surprise'),tapText=document.getElementById('tapText');
+function openGift(){if(gift.classList.contains('open'))return;gift.classList.add('open');tapText.classList.add('hidden');setTimeout(()=>lockPanel.classList.add('show'),550);burst(100)}
+gift.addEventListener('click',openGift);gift.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}})
+function unlock(){const p=document.getElementById('pass').value;if(p==='dost2027'){lockPanel.classList.remove('show');surprise.classList.add('show');burst(180);startFloat()}else{document.getElementById('error').textContent='کوڈ درست نہیں، دوبارہ کوشش کرو ❤️';burst(24)}}
+document.getElementById('unlock').addEventListener('click',unlock);document.getElementById('pass').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
+document.getElementById('again').addEventListener('click',()=>{burst(180);startFloat()});
+const canvas=document.getElementById('fireworks'),ctx=canvas.getContext('2d');let W,H,particles=[];
+function resize(){W=canvas.width=innerWidth*devicePixelRatio;H=canvas.height=innerHeight*devicePixelRatio;canvas.style.width=innerWidth+'px';canvas.style.height=innerHeight+'px';ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}addEventListener('resize',resize);resize();
+function burst(n){for(let k=0;k<n;k++){let x=Math.random()*innerWidth,y=Math.random()*innerHeight*.75,ang=Math.random()*Math.PI*2,s=1+Math.random()*5;particles.push({x,y,vx:Math.cos(ang)*s,vy:Math.sin(ang)*s,life:45+Math.random()*35,max:80,h:Math.floor(Math.random()*360),r:1+Math.random()*2.5})}}
+function loop(){ctx.clearRect(0,0,innerWidth,innerHeight);particles=particles.filter(p=>p.life>0);for(const p of particles){p.x+=p.vx;p.y+=p.vy;p.vy+=.035;p.vx*=.99;p.life--;ctx.globalAlpha=Math.max(0,p.life/p.max);ctx.fillStyle=`hsl(${p.h},100%,70%)`;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;requestAnimationFrame(loop)}loop();
+let floatTimer;function startFloat(){for(let i=0;i<24;i++){setTimeout(()=>{const el=document.createElement('div');el.className='floating';el.textContent=['💖','💜','✨','🎈','⭐'][Math.floor(Math.random()*5)];el.style.left=Math.random()*95+'vw';el.style.animationDuration=(5+Math.random()*5)+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),10500)},i*120)}}
+setInterval(()=>{if(surprise.classList.contains('show'))burst(12)},1800);
+</script>
+</body>
+</html>
